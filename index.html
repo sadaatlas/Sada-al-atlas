@@ -25,7 +25,7 @@
   }
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-bottom:6rem}
 body{margin:0;background:var(--bg);color:var(--text);font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;
   padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
 button,input{font:inherit;color:inherit}
@@ -81,6 +81,9 @@ aside h2{margin:1.5rem .75rem .5rem;font-size:.85rem;color:var(--dim)}
 .side-note{margin:1.5rem .75rem 0;font-size:.75rem;line-height:1.7;color:var(--dim)}
 .snapshot-line{font-size:.78rem;font-weight:500;color:var(--dim);display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center}
 .notice{border-radius:999px;background:var(--surface);padding:.25rem .75rem;font-size:.78rem;font-weight:700;color:var(--green)}
+.delay-alert{margin-bottom:.75rem;border:1px solid var(--gold);border-radius:16px;background:var(--surface);
+  padding:.85rem 1rem;font-size:.9rem;line-height:1.85;color:var(--text)}
+.delay-alert b{color:var(--accent)}
 
 /* الواجهة البطولية */
 .hero{position:relative;margin-top:.75rem;overflow:hidden;border-radius:28px;box-shadow:var(--shadow)}
@@ -108,7 +111,8 @@ aside h2{margin:1.5rem .75rem .5rem;font-size:.85rem;color:var(--dim)}
 .btn-outline:hover{border-color:var(--gold)}
 
 /* الرقائق والعناوين */
-.chips{margin-top:1.25rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.chips{margin-top:1.25rem;display:flex;flex-wrap:wrap;gap:.5rem;scroll-margin-bottom:6rem}
+.chip{scroll-margin-bottom:6rem}
 .chip{border-radius:999px;padding:.5rem 1rem;font-size:.9rem;font-weight:700;background:var(--surface);
   outline:1px solid var(--border);color:var(--text)}
 .chip:hover{outline-color:var(--gold)}
@@ -280,7 +284,7 @@ footer p{margin:.15rem 0}
         <button type="submit" aria-label="تنفيذ البحث" data-icon="search"></button>
       </div>
     </form>
-    <span class="date-badge">تحديث 20 ديسمبر 2026</span>
+    <span class="date-badge">آخر تحديث ناجح: 20 ديسمبر 2026</span>
   </div>
   <form class="mobile-search" id="search-form-mobile" role="search">
     <label class="sr-only" for="search-mobile">ابحث في محتوى الموقع</label>
@@ -301,8 +305,9 @@ footer p{margin:.15rem 0}
   </aside>
 
   <main id="main">
+    <p class="delay-alert" role="status"><b>تنبيه:</b> تأخر تحديث 21 ديسمبر 2026 لتعذر الوصول إلى المصادر. المعروض أدناه من آخر تحديث ناجح: قسم التحليل من 20 ديسمبر 2026، وبقية الأقسام من 19 ديسمبر 2026. يُنشر الموقع يوميا صباحا، وكل عنصر برابط مصدره وتاريخ نشره كما نشره المصدر.</p>
     <div class="snapshot-line">
-      <span>تحديث 20 ديسمبر 2026: تجدد قسم التحليل صباح اليوم، وبقية الأقسام من آخر تحديث ناجح في 19 ديسمبر 2026. كل عنصر برابط مصدره وتاريخ نشره كما نشره المصدر، ويُنشر الموقع يوميا صباحا.</span>
+      <span>آخر تحديث ناجح: التحليل 20 ديسمبر 2026، وبقية الأقسام 19 ديسمبر 2026.</span>
       <span class="notice" id="notice" role="status" hidden></span>
     </div>
     <div id="view"></div>
